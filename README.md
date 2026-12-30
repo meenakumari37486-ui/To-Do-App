@@ -32,7 +32,7 @@ This app helps users manage their daily tasks easily.
 - Add dark mode
 
 ## live Demo
-[Click here to open my To-Do-App](https://meenakumari37486-ui.github.io/To-Do-App/)
+[Click here to open my To-Do-App](https://lambent-snickerdoodle-3a6883.netlify.app/)
 
 <img width="1902" height="842" alt="Screenshot 2026-12-29 203351" src="https://github.com/user-attachments/assets/05502f73-3539-4770-84da-523d932d48bc" />
 
